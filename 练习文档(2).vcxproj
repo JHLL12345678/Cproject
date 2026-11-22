@@ -19,11 +19,21 @@
     </ProjectConfiguration>
   </ItemGroup>
   <ItemGroup>
+    <ClCompile Include="2958.最多 K 个重复元素的最长子数组.cpp" />
+    <ClCompile Include="[力扣]-1004.最大连续1的个数 III.c" />
     <ClCompile Include="[力扣]-1052. 爱生气的书店老板.c" />
+    <ClCompile Include="[力扣]-1208.尽可能使字符串相等.c" />
+    <ClCompile Include="[力扣]-1493.删掉一个元素以后全为1的最长子数组.c" />
+    <ClCompile Include="[力扣]-1695.删除子数组的最大得分.c" />
     <ClCompile Include="[力扣]-1888.使二进制字符串字符交替的最少反转次数.c" />
+    <ClCompile Include="[力扣]-2958.最多 K 个重复元素的最长子数组.c" />
+    <ClCompile Include="[力扣]-3090.每个字符最多出现两次的最长子字符串.c" />
     <ClCompile Include="[力扣]-3679.使库存平衡的最少丢弃次数.c" />
     <ClCompile Include="[洛谷]-P8577 [CoE R5] 暴龙的白菜.c" />
     <ClCompile Include="种树.c" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="[力扣]-2156.查找给定哈希值的子串困难!!!" />
   </ItemGroup>
   <PropertyGroup Label="Globals">
     <VCProjectVersion>18.0</VCProjectVersion>

@@ -30,5 +30,29 @@
     <ClCompile Include="[力扣]-1888.使二进制字符串字符交替的最少反转次数.c">
       <Filter>源文件</Filter>
     </ClCompile>
+    <ClCompile Include="[力扣]-3090.每个字符最多出现两次的最长子字符串.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="[力扣]-1493.删掉一个元素以后全为1的最长子数组.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="[力扣]-1208.尽可能使字符串相等.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="[力扣]-1695.删除子数组的最大得分.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="[力扣]-2958.最多 K 个重复元素的最长子数组.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="2958.最多 K 个重复元素的最长子数组.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="[力扣]-1004.最大连续1的个数 III.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="[力扣]-2156.查找给定哈希值的子串困难!!!" />
   </ItemGroup>
 </Project>
