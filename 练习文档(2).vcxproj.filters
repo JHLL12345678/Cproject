@@ -27,5 +27,8 @@
     <ClCompile Include="[洛谷]-P8577 [CoE R5] 暴龙的白菜.c">
       <Filter>源文件</Filter>
     </ClCompile>
+    <ClCompile Include="[力扣]-1888.使二进制字符串字符交替的最少反转次数.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
   </ItemGroup>
 </Project>
