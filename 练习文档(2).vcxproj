@@ -20,7 +20,7 @@
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="2958.最多 K 个重复元素的最长子数组.cpp" />
-    <ClCompile Include="不计入文档.c" />
+    <ClCompile Include="有传送门的BFS.c" />
     <ClCompile Include="蚂蚁%28模拟做的%29.c" />
     <ClCompile Include="[力扣]-1004.最大连续1的个数 III.c" />
     <ClCompile Include="[力扣]-1052. 爱生气的书店老板.c" />
