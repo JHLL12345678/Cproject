@@ -90,6 +90,18 @@
     <ClCompile Include="[链表]-206.反转链表.c">
       <Filter>源文件</Filter>
     </ClCompile>
+    <ClCompile Include="试着使用cpp去创造cpp.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="[牛客周赛172]-qc的字符串.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="空白文档.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="[牛客周赛172]-qc的矩阵.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <None Include="[力扣]-2156.查找给定哈希值的子串困难!!!" />

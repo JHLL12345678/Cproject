@@ -20,10 +20,13 @@
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="2958.最多 K 个重复元素的最长子数组.cpp" />
+    <ClCompile Include="[牛客周赛172]-qc的字符串.c" />
+    <ClCompile Include="[牛客周赛172]-qc的矩阵.c" />
     <ClCompile Include="[链表]-147.对链表进行插入排序.c" />
     <ClCompile Include="[链表]-206.反转链表.c" />
     <ClCompile Include="[链表]-2807.在链表中插入最大公约数.c" />
     <ClCompile Include="有传送门的BFS.c" />
+    <ClCompile Include="空白文档.c" />
     <ClCompile Include="蚂蚁%28模拟做的%29.c" />
     <ClCompile Include="[力扣]-1004.最大连续1的个数 III.c" />
     <ClCompile Include="[力扣]-1052. 爱生气的书店老板.c" />
@@ -44,6 +47,7 @@
     <ClCompile Include="[链表]-725.分隔链表.c" />
     <ClCompile Include="[链表]-817.链表组件.c" />
     <ClCompile Include="种树.c" />
+    <ClCompile Include="试着使用cpp去创造cpp.cpp" />
   </ItemGroup>
   <ItemGroup>
     <None Include="[力扣]-2156.查找给定哈希值的子串困难!!!" />
